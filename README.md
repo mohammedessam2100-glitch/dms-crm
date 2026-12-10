@@ -1,25 +1,8 @@
-# DMS CRM — Starter
+# Supabase setup
+1. Create a Supabase project.
+2. Copy `.env.example` to `.env.local` and fill in the project URL and anon key.
+3. Run `supabase/schema.sql` in the Supabase SQL editor.
+4. Create the initial admin user from Supabase Auth, then set that user's profile role to `admin`.
+5. Invite employees through a controlled admin workflow before using real customer data.
 
-واجهة تأسيسية عربية RTL لتطبيق DMS CRM، قابلة للتحويل إلى تطبيق مثبت على الكمبيوتر والموبايل (PWA).
-
-## الموجود حالياً
-- مشروع Next.js + TypeScript.
-- واجهة أولية للوحة التحكم بالعربية.
-- ملف PWA manifest وService Worker أولي.
-- مخطط PostgreSQL/Supabase يشمل المستخدمين، الفروع، العملاء، سجل الأنشطة، المتابعات، الحجوزات والإشعارات.
-- سياسات RLS أولية لتقييد بيانات الموظفين بعملائهم.
-
-## التشغيل المحلي
-1. ثبّت Node.js 20 أو أحدث.
-2. نفّذ `npm install`.
-3. انسخ `.env.example` إلى `.env.local` وأدخل بيانات مشروع Supabase.
-4. نفّذ `supabase/schema.sql` في SQL Editor داخل Supabase.
-5. نفّذ `npm run dev` وافتح `http://localhost:3000`.
-
-## مهم قبل الاستخدام الحقيقي
-هذه نسخة تأسيسية وليست نظاماً إنتاجياً مكتملاً. لم يتم بعد تنفيذ تسجيل الدخول، واجهات CRUD، إنشاء حسابات الموظفين، المهام المجدولة، الإشعارات الفعلية، التقارير، التصدير، النسخ الاحتياطي أو اختبارات الأمان. لا تدخل بيانات مرضى أو عملاء حقيقية قبل استكمالها ومراجعة سياسات الوصول واختبارها.
-
-## ملاحظات التصميم
-- لا يوجد ربط تلقائي بواتساب.
-- لا توجد كلمات مرور افتراضية أو حسابات تجريبية ثابتة.
-- يجب إنشاء حساب المدير والموظفين من مسار آمن موثوق، وليس من واجهة العميل.
+Do not put a service-role key in browser code. Do not create shared employee passwords.

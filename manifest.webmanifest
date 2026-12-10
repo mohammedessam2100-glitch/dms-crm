@@ -1,0 +1,12 @@
+{
+  "name": "DMS CRM",
+  "short_name": "DMS CRM",
+  "description": "إدارة عملاء وحجوزات DMS Clinic",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#10233f",
+  "icons": []
+}
